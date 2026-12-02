@@ -1,0 +1,14 @@
+# Dependencias
+node_modules/
+
+# Secretos y sesion de WhatsApp
+.env
+auth_info/
+
+# Archivos temporales y logs
+tmp/
+*.log
+*.zip
+
+# Binarios locales
+yt-dlp.exe
